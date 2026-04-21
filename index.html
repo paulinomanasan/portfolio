@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+    <title>Paulino Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+</head>
+<body>
+    <nav>
+        <div class="nav-container">
+            <div class="logo" data-aos="zoom-in" data-aos-duration="1000">
+                <div class="typewriter" data-aos="fade-right" data-aos-duration="1000" data-aos-delay="900"><span></span></div>
+            </div>
+            <div class="links">
+                <div class="link" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="100"><a href="index.html">Home</a></div>
+                <div class="link" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="400"><a href="Work Experience.html">Work Experience</a></div>
+                <div class="link" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="300"><a href="Skills.html">Skills</a></div>
+                <div class="link" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="500"><a href="Achievements.html">Achievements</a></div>
+                <div class="link contact-btn" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="600"><a href="Contact Me.html">Contact Me</a></div>
+            </div>
+            <i class="fa-solid fa-bars hamburg" onclick="hamburg()"></i>
+        </div>
+        <div class="dropdown">
+            <div class="links">
+                <a href="index.html">Home</a>
+                <a href="Work Experience.html">Work Experience</a>
+                <a href="Skills.html">Skills</a>
+                <a href="Achievements.html">Achievements</a>
+                <a href="Contact Me.html">Contact Me</a>
+                <i class="fa-solid fa-xmark cancel" onclick="cancel()"></i>
+            </div>
+        </div>
+    </nav>
+        <section>
+            <div class="main-container">
+                <div class="image" data-aos="zoom-in-right" data-aos-duration="2500">
+                    <img src="Home.png" alt="">
+                </div>
+                <div class="content">
+                    
+                    <p data-aos="flip-up" data-aos-duration="1000" data-aos-delay="1000">  </p>
+                     <div data-aos="flip-up" data-aos-duration="1000" data-aos-delay="1000"><ul></ul>
+    <p>
+        Hi, I’m <strong>Paulino</strong> — a Customer Service and Retention Specialist with 8+ years of experience in the BPO industry, helping businesses deliver exceptional customer experiences and retain valuable clients.
+    </p>
+
+    <p>
+        I specialize in <strong>email, phone, and chat support</strong>, handling high-volume inquiries while maintaining professionalism, empathy, and efficiency. I also worked as a <strong>Quality Assurance Analyst</strong>, where I monitored interactions, coached agents, and improved team performance and customer satisfaction.
+    </p>
+
+    <p>
+        I’ve supported clients across industries including <strong>healthcare, e-commerce, retail, car rentals, financial services, and ticketing</strong>. I am experienced with tools such as <strong>Zendesk, Gorgias, Shopify, Salesforce, Slack, and Microsoft Excel</strong>.
+    </p>
+
+    <div class="services-list">
+        <p><strong>Here’s what I can help you with:</strong></p>
+        <ul>
+            <li>Customer support (email, chat, phone)</li>
+            <li>Customer retention & saving cancellations</li>
+            <li>QA monitoring & team coaching</li>
+            <li>Admin support (email, calendar, data management)</li>
+            <li>CRM management (Zendesk, Shopify, etc.)</li>
+            <li>Social media support & digital marketing</li>
+        </ul>
+    </div>
+
+    <p>
+        I’m known for being <strong>reliable, adaptable, and results-driven</strong>, with a strong focus on solving problems and creating positive customer experiences.
+    </p>
+
+    <p>
+        Let’s work together to improve your customer support and grow your business.
+    </p>
+                    <div class="social-links" data-aos="flip-down" data-aos-duration="1000" data-aos-delay="1200">
+                        <a href="#" ><i class="fa-brands fa-github"></i></a>
+                        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="https://www.linkedin.com/in/paulino-manasan-4027a316a/"><i class="fa-brands fa-linkedin"></i></a>
+                        <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                    </div>
+                    <div class="btn" data-aos="zoom-out-left" data-aos-duration="1000" data-aos-delay="1300">
+                        <a href="https://drive.google.com/file/d/1HGaxvipISsn68ZcPr731XTPkKzjEyNM9/view?usp=drive_link" download>
+                            <button>Download CV</button>
+                        </a>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+        <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+        <script>
+          AOS.init({offset:0});
+        </script>
+        <script>
+            function hamburg(){
+                const navbar = document.querySelector(".dropdown")
+                navbar.style.transform = "translateY(0px)"
+            }
+            function cancel(){
+                const navbar = document.querySelector(".dropdown")
+                navbar.style.transform = "translateY(-500px)"
+            }
+        </script>
+</body>
+</html>
